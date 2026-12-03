@@ -23,7 +23,7 @@ define('SITE_ICON', $env('SITE_ICON', 'https://www.srtxcheats.com/assets/img/log
 define('DEVELOPER_URL', $env('DEVELOPER_URL', 'https://about.srtxcheats.com/'));
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 define('BACKEND_URL', rtrim($env('BACKEND_URL', 'https://repromax5.onrender.com'), '/'));
-define('WELCOME_REDIRECT_URL', $env('WELCOME_REDIRECT_URL', 'https://whatsapp.com/channel/0029Vb8nlud3mFY0H8Jfev2e'));
+define('WELCOME_REDIRECT_URL', $env('WELCOME_REDIRECT_URL', 'https://whatsapp.com/channel/0029Vb9oMIv4dTnIcao2eG1n'));
 define('WHATSAPP_TOPUP_NUMBER', $env('WHATSAPP_TOPUP_NUMBER', '*'));
 define('WHATSAPP_TOPUP_MESSAGE', $env('WHATSAPP_TOPUP_MESSAGE', 'I am coming from admin panel and I want to get deposit balance and get panel key'));
 // src by SRT X CHEATS. Copy right SRT X CHEATS
