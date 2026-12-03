@@ -18,7 +18,7 @@ $env = static fn (string $k, string $d = '') => (($v = getenv($k)) !== false && 
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 define('COPYRIGHT_NAME', $env('COPYRIGHT_NAME', 'NK STORE'));
 define('SITE_NAME', $env('SITE_NAME', 'NK STORE'));
-define('SITE_URL', rtrim($env('SITE_URL', 'https://www.srtxcheats.com'), '/'));
+define('SITE_URL', rtrim($env('SITE_URL', 'https://https://nkstore.srtxcheats.com/'), '/'));
 define('SITE_ICON', $env('SITE_ICON', 'https://www.srtxcheats.com/assets/img/logo.png'));
 define('DEVELOPER_URL', $env('DEVELOPER_URL', 'https://about.srtxcheats.com/'));
 // src by SRT X CHEATS. Copy right SRT X CHEATS
@@ -29,8 +29,8 @@ define('WHATSAPP_TOPUP_MESSAGE', $env('WHATSAPP_TOPUP_MESSAGE', 'I am coming fro
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 
 define('BANNERS', [
-    ['image' => 'https://i.postimg.cc/FRYbbqQD/Neon-Tech-Support-Banner.png', 'link' => 'https://www.srtxcheats.com/login.php'],
-    ['image' => 'https://i.postimg.cc/Y04X909c/SRT-X-Cheats-Tech-Banner.png', 'link' => 'https://www.srtxcheats.com/login.php'],
+    ['image' => 'https://i.postimg.cc/59FRRMWC/photo-2026-12-03-22-11-18.jpg', 'link' => 'https://https://nkstore.srtxcheats.com//login.php'],
+    ['image' => 'https://i.postimg.cc/0QZygJSb/photo-2026-12-03-22-11-22.jpg', 'link' => 'https://https://nkstore.srtxcheats.com//login.php'],
 ]);
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 
