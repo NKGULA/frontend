@@ -55,25 +55,6 @@ require_once __DIR__ . '/../includes/nav.php';
 .qr-bottom{padding-top:10px}
 .pending-note{background:rgba(156,163,175,.2);border:1px solid rgba(156,163,175,.4);border-radius:12px;padding:14px;
   font-size:13px;line-height:1.7;color:var(--text-primary);text-align:left}
-
-/* Auto-Verify Animated Checking UI (NK Store theme) */
-@keyframes apSpin{to{transform:rotate(360deg)}}
-@keyframes apTickPop{0%{transform:scale(.75);opacity:.45}65%{transform:scale(1.12);opacity:1}100%{transform:scale(1);opacity:1}}
-@keyframes apScaleIn{0%{transform:scale(.7);opacity:0}100%{transform:scale(1);opacity:1}}
-.ap-ring-wrap{position:relative;width:88px;height:88px;margin:10px auto 14px;display:flex;align-items:center;justify-content:center}
-.ap-ring-spin{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(111,95,240,.18);border-top-color:var(--neon-purple);border-right-color:var(--neon-green);animation:apSpin 1s linear infinite}
-.ap-sec-num{position:relative;font-family:var(--font-mono);font-size:28px;font-weight:900;color:var(--text-primary);display:flex;align-items:baseline;gap:2px}
-.ap-sec-num small{font-size:13px;font-weight:700;color:var(--neon-amber)}
-.ap-sec-pop{animation:apTickPop .32s ease}
-.ap-meta-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-size:12px}
-.ap-meta-pill{padding:5px 10px;border-radius:999px;background:var(--glass-panel);border:1px solid var(--glass-border);color:var(--text-secondary);font-family:var(--font-mono);font-weight:700}
-.ap-meta-pill strong{color:var(--neon-amber)}
-.ap-progress-track{width:100%;height:7px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden;margin-bottom:10px;border:1px solid var(--glass-border)}
-.ap-progress-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--neon-purple),var(--neon-green));transition:width .35s ease}
-.ap-badge-circle{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;animation:apScaleIn .35s ease}
-.ap-badge-ok{background:rgba(61,220,151,.14);border:2px solid var(--neon-green);color:var(--neon-green);box-shadow:0 0 24px rgba(61,220,151,.25)}
-.ap-badge-fail{background:rgba(245,114,111,.14);border:2px solid var(--neon-red);color:var(--neon-red);box-shadow:0 0 24px rgba(245,114,111,.22)}
-.ap-congrats-amt{font-family:var(--font-mono);font-size:26px;font-weight:900;color:var(--neon-green);margin:4px 0 8px}
 </style>
 
 <main class="page-shell">
@@ -99,14 +80,7 @@ require_once __DIR__ . '/../includes/nav.php';
 
     <div class="field" style="margin-top:14px">
       <label><i class="fas fa-pen"></i> Or enter a custom amount</label>
-      <input type="number" id="customAmount" placeholder="e.g. 750" min="10" step="1" inputmode="numeric">
-    </div>
-
-    <div class="amt-section-label" style="margin-top:14px">Payment method (Instant Auto-Verify)</div>
-    <div class="amt-chip-grid" id="methodPresets">
-      <button type="button" class="amt-chip active" data-method="esewa" data-cur="NPR" data-label="eSewa"><i class="fas fa-wallet" style="color:var(--neon-green)"></i> eSewa</button>
-      <button type="button" class="amt-chip" data-method="upi" data-cur="INR" data-label="UPI / PhonePe"><i class="fas fa-mobile-screen" style="color:var(--neon-amber)"></i> UPI / GPay</button>
-      <button type="button" class="amt-chip" data-method="binance" data-cur="USD" data-label="Binance USDT"><i class="fas fa-coins" style="color:#f0b90b"></i> Binance</button>
+      <input type="number" id="customAmount" placeholder="e.g. 750" min="50" step="1" inputmode="numeric">
     </div>
 
     <div class="profile-missing-note hidden" id="profileMissingNote">
@@ -114,7 +88,7 @@ require_once __DIR__ . '/../includes/nav.php';
     </div>
 
     <button type="button" class="btn btn-solid" id="qrPayBtn" style="margin-top:16px;width:100%">
-      <span class="btn-text"><i class="fas fa-bolt"></i> Deposit with Auto-Verify (min NRP 10)</span>
+      <span class="btn-text"><i class="fas fa-qrcode"></i> Pay with QR (min NRP 100)</span>
     </button>
     <div class="pay-or">or</div>
     <button type="button" class="btn btn-ghost" id="depositBtn" style="margin-top:8px;width:100%">
@@ -124,94 +98,13 @@ require_once __DIR__ . '/../includes/nav.php';
   </div>
 </div>
 
-<div id="apNameModal" class="modal-overlay hidden">
-  <div class="panel" style="max-width:400px;width:100%">
-    <div class="prompt-header"><i class="fas fa-bolt" style="color:var(--neon-purple)"></i> COMPLETE DEPOSIT</div>
-    <div class="dim" style="font-size:12px;margin-bottom:12px">
-      Amount: <strong id="apAmtLabel" style="color:var(--neon-amber)">NRP 0</strong> &middot; Method: <strong id="apMethodLabel" style="color:var(--neon-green)">eSewa</strong>
-    </div>
-    <div class="field">
-      <label id="apNameFieldLabel"><i class="fas fa-user"></i> Enter Your eSewa Account Name</label>
-      <input type="text" id="apSenderName" placeholder="e.g. Manish Kumar" autocomplete="off">
-    </div>
-    <button type="button" class="btn btn-solid" id="apConfirmPayBtn" style="margin-bottom:8px;width:100%;position:relative">
-      <span class="btn-text"><i class="fas fa-qrcode"></i> Pay</span>
-      <span class="btn-spinner"><span class="spinner"></span></span>
-    </button>
-    <button type="button" class="btn btn-ghost" id="apCancelNameBtn" style="width:100%"><i class="fas fa-xmark"></i> Cancel</button>
-  </div>
-</div>
-
 <div id="qrFull" class="qr-full hidden">
   <div class="qr-top">
-    <div>
-      <div class="amt" id="qrAmt">NRP 0</div>
-      <div class="hint">Pay exact amount, then tap &ldquo;Payment Done&rdquo;. <span id="qrRefTag" style="color:var(--neon-amber);font-family:var(--font-mono)"></span></div>
-    </div>
+    <div><div class="amt" id="qrAmt">NRP 0</div><div class="hint">Pay exactly this amount, then tap “I have paid”.</div></div>
     <button type="button" class="qr-close" id="qrClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
   </div>
   <div class="qr-img-wrap"><img src="/assets/img/nk-pay-qr.jpg?v=2" alt="Scan and pay"></div>
-  <div class="qr-bottom" style="display:flex;gap:8px">
-    <button type="button" class="btn btn-ghost" id="qrCancelBtn" style="flex:0.7"><i class="fas fa-xmark"></i> Cancel</button>
-    <button type="button" class="btn btn-solid" id="qrPaidBtn" style="flex:1.5;position:relative">
-      <span class="btn-text"><i class="fas fa-check"></i> Payment Done</span>
-      <span class="btn-spinner"><span class="spinner"></span></span>
-    </button>
-  </div>
-</div>
-
-<div id="apStatusModal" class="modal-overlay hidden">
-  <div class="panel" style="max-width:400px;width:100%;text-align:center">
-    <!-- VIEW 1: CHECKING BALANCE (1..3 sec = 1 count, 20 checks) -->
-    <div id="apViewChecking">
-      <div class="prompt-header" style="justify-content:center">
-        <i class="fas fa-circle-notch fa-spin" style="color:var(--neon-purple)"></i> CHECKING BALANCE
-      </div>
-      <div class="ap-ring-wrap">
-        <div class="ap-ring-spin"></div>
-        <div class="ap-sec-num"><span id="apSecDigit">1</span><small>s</small></div>
-      </div>
-      <div class="ap-meta-row">
-        <span class="ap-meta-pill">Check <strong id="apCheckCount">1</strong> / 20</span>
-        <span class="ap-meta-pill">Ref: <code id="apCheckRef" style="color:var(--neon-blue)">-</code></span>
-      </div>
-      <div class="ap-progress-track">
-        <div class="ap-progress-fill" id="apProgressFill"></div>
-      </div>
-      <div class="dim" style="font-size:12px;line-height:1.5;margin-bottom:14px">
-        Counting 1 &middot; 2 &middot; 3 sec per check (max 20 checks).<br>Balance adds automatically once verified
-      </div>
-      <button type="button" class="btn btn-ghost" id="apCancelCheckBtn" style="width:100%">
-        <i class="fas fa-xmark"></i> Cancel
-      </button>
-    </div>
-
-    <!-- VIEW 2: CONGRATULATIONS (AUTO-VERIFIED & CREDITED) -->
-    <div id="apViewCongrats" class="hidden">
-      <div class="ap-badge-circle ap-badge-ok"><i class="fas fa-check"></i></div>
-      <div class="prompt-header" style="justify-content:center;color:var(--neon-green)">CONGRATULATIONS!</div>
-      <div class="ap-congrats-amt" id="apCongratsAmt">+ NRP 0</div>
-      <div class="pending-note" style="text-align:center;margin-bottom:14px;border-color:rgba(61,220,151,.35);background:rgba(61,220,151,.08)">
-        Amount automatically verified &amp; added to your wallet.<br>
-        New Balance: <strong id="apCongratsBal" style="color:var(--neon-amber)">NRP 0</strong>
-      </div>
-      <button type="button" class="btn btn-solid" id="apCongratsOkBtn" style="width:100%">
-        <i class="fas fa-check"></i> Done
-      </button>
-    </div>
-
-    <!-- VIEW 3: REJECTED DIRECTLY (UNMATCHED AFTER 20 CHECKS) -->
-    <div id="apViewRejected" class="hidden">
-      <div class="ap-badge-circle ap-badge-fail"><i class="fas fa-xmark"></i></div>
-      <div class="prompt-header" style="justify-content:center;color:var(--neon-red)">PAYMENT REJECTED</div>
-      <div class="pending-note" id="apRejectMsg" style="text-align:center;margin-bottom:14px;border-color:rgba(245,114,111,.4);background:rgba(245,114,111,.08)">
-        Could not auto-match payment after 20 checks (60s).<br>Order rejected &mdash; no balance added.
-      </div>
-      <button type="button" class="btn btn-ghost" id="apRejectCloseBtn" style="width:100%">
-        <i class="fas fa-xmark"></i> Close
-      </button>
-    </div>
-  </div>
+  <div class="qr-bottom"><button type="button" class="btn btn-solid" id="qrPaidBtn" style="width:100%"><i class="fas fa-check"></i> I have paid</button></div>
 </div>
 
 <div id="txModal" class="modal-overlay hidden">
@@ -244,12 +137,11 @@ require_once __DIR__ . '/../includes/nav.php';
 <script type="module">
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 import { requireAuth, getData, toast, backendFetch, cacheClear } from '/assets/js/app.js?v=20261112-1';
-import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261209';
 
 const AMOUNT_PRESETS = [100, 300, 500, 1000, 2000, 5000];
 // src by SRT X CHEATS. Copy right SRT X CHEATS
-const MIN_AMOUNT = 10;
-const QR_MIN_AMOUNT = 10;
+const MIN_AMOUNT = 50;
+const QR_MIN_AMOUNT = 100;
 
 const amountInput = document.getElementById('customAmount');
 const chipGrid = document.getElementById('amountPresets');
@@ -299,7 +191,18 @@ const openOv = (id) => $(id).classList.remove('hidden');
 const closeOv = (id) => $(id).classList.add('hidden');
 function setBusy(btn, on) { btn.classList.toggle('loading', on); btn.disabled = on; }
 
-_0x9e1a({ backendFetch, toast, getProfile: () => profileCache, setQrAmount: (v) => { qrAmount = v; }, minAmount: QR_MIN_AMOUNT });
+$('qrPayBtn').addEventListener('click', () => {
+    const amount = parseInt(amountInput.value, 10);
+    // src by SRT X CHEATS. Copy right SRT X CHEATS
+    if (!amount || amount < QR_MIN_AMOUNT) { toast(`Enter an amount of at least NRP ${QR_MIN_AMOUNT}`, 'error'); return; }
+    qrAmount = amount;
+    $('qrAmt').textContent = `NRP ${amount}`;
+    $('txAmt').textContent = `NRP ${amount}`;
+    openOv('qrFull'); lockScroll(true);
+// src by SRT X CHEATS. Copy right SRT X CHEATS
+});
+$('qrClose').addEventListener('click', () => { closeOv('qrFull'); lockScroll(false); });
+$('qrPaidBtn').addEventListener('click', () => { closeOv('qrFull'); openOv('txModal'); setTimeout(() => $('txCode').focus(), 50); });
 $('txBackBtn').addEventListener('click', () => { closeOv('txModal'); openOv('qrFull'); });
 // The transaction-code rules are NOT checked or described here on purpose: the server validates and rejects a bad code at once
 // (see /api/user/topup-qr). Showing the format in the browser would only teach fakers how to build a code that passes.
