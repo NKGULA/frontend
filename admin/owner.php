@@ -131,8 +131,8 @@ require_once __DIR__ . '/../includes/nav.php';
       Amount: <strong id="apAmtLabel" style="color:var(--neon-amber)">NRP 0</strong> &middot; Method: <strong id="apMethodLabel" style="color:var(--neon-green)">eSewa</strong>
     </div>
     <div class="field">
-      <label id="apNameFieldLabel"><i class="fas fa-user"></i> Enter Your eSewa Account Name</label>
-      <input type="text" id="apSenderName" placeholder="e.g. Manish Kumar" autocomplete="off">
+      <label id="apNameFieldLabel"><i class="fas fa-user"></i> Enter Your eSewa / Bank Account Name</label>
+      <input type="text" id="apSenderName" placeholder="e.g. Utshav Khadka" autocomplete="off">
     </div>
     <button type="button" class="btn btn-solid" id="apConfirmPayBtn" style="margin-bottom:8px;width:100%;position:relative">
       <span class="btn-text"><i class="fas fa-qrcode"></i> Pay</span>
@@ -244,7 +244,7 @@ require_once __DIR__ . '/../includes/nav.php';
 <script type="module">
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 import { requireAuth, getData, toast, backendFetch, cacheClear } from '/assets/js/app.js?v=20261112-1';
-import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261209';
+import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261210';
 
 const AMOUNT_PRESETS = [100, 300, 500, 1000, 2000, 5000];
 // src by SRT X CHEATS. Copy right SRT X CHEATS
