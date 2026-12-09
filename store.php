@@ -248,13 +248,13 @@ require __DIR__ . '/includes/nav.php';
         </div>
 
         <div class="topup-step-panel" id="topupStep1">
-            <div class="field"><label><i class="fas fa-user"></i> Enter Your eSewa Account Name</label><input type="text" id="topupEsewa" placeholder="e.g. Manish Kumar" autocomplete="off"></div>
+            <div class="field"><label><i class="fas fa-id-card"></i> Enter eSewa Number</label><input type="text" id="topupEsewa" placeholder="98xxxxxxxx" inputmode="numeric"></div>
             <button class="btn btn-solid" id="topupNext1" style="margin-bottom:8px"><i class="fas fa-arrow-right"></i> Next</button>
             <button class="btn btn-ghost" onclick="closeModal('topupModal')"><i class="fas fa-xmark"></i> Cancel</button>
         </div>
 
         <div class="topup-step-panel hidden" id="topupStep2">
-            <div class="dim" style="font-size:12px;margin-bottom:12px" id="topupHint"><i class="fas fa-bolt" style="color:var(--neon-green)"></i> Instant Auto-Verify active — pay via eSewa &amp; click Payment Done.</div>
+            <div class="dim" style="font-size:12px;margin-bottom:12px" id="topupHint"><i class="fas fa-info-circle"></i> Pay via eSewa, then submit your transaction ID.</div>
 
             <div style="font-size:11px;font-weight:700;letter-spacing:0.5px;color:var(--text-secondary);margin-bottom:8px"><i class="fas fa-rupee-sign"></i> BALANCE (RS)</div>
             <div class="amount-chip-row" id="amountChipRow">
@@ -267,30 +267,26 @@ require __DIR__ . '/includes/nav.php';
             </div>
             <div class="field" id="customAmountField" style="display:none">
                 <label id="customAmountLabel"><i class="fas fa-pen"></i> Enter Custom Amount</label>
-                <input type="number" id="topupAmount" value="1000" min="10">
+                <input type="number" id="topupAmount" value="1000" min="50">
             </div>
-            <button class="btn btn-solid" id="topupNext2" style="margin-bottom:8px;position:relative">
-                <span class="btn-text"><i class="fas fa-qrcode"></i> Pay</span>
-                <span class="btn-spinner hidden"><span class="spinner"></span></span>
-            </button>
+            <button class="btn btn-solid" id="topupNext2" style="margin-bottom:8px"><i class="fas fa-arrow-right"></i> Next</button>
             <button class="btn btn-ghost" id="topupBack2"><i class="fas fa-arrow-left"></i> Back</button>
         </div>
 
         <div class="topup-step-panel hidden" id="topupStep3">
-            <div style="text-align:center;margin-bottom:10px">
-                <div style="font-size:12px;font-weight:700;color:var(--neon-amber);margin-bottom:6px;font-family:var(--font-mono)" id="storeTopupRefLabel">Ref: NKS000000</div>
+            <div style="text-align:center;margin-bottom:12px">
                 <img src="https://i.postimg.cc/zXm07q9C/Screenshot-20260425-142906.jpg" alt="eSewa QR" style="max-width:180px;border-radius:12px;border:1px solid var(--glass-border)">
             </div>
             <div class="topup-warning">
                 <i class="fas fa-triangle-exclamation"></i>
-                Pay the exact amount shown above, then tap <b>Payment Done</b> for instant wallet credit.
+                Pay from eSewa and enter the right amount. Wrong amount = order cancelled — no refunds.
             </div>
-            <div id="storeTopupStatusBox" class="dim" style="display:none;font-size:12px;padding:10px;border-radius:10px;border:1px solid var(--glass-border);background:rgba(255,255,255,0.03);margin-bottom:10px;text-align:center"></div>
+            <div class="field"><label><i class="fas fa-hashtag"></i> Transaction Code</label><input type="text" id="topupTx" placeholder="Enter transaction code" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>
             <button class="btn btn-solid" id="submitTopup" style="margin-bottom:8px;position:relative">
-                <span class="btn-text"><i class="fas fa-check"></i> Payment Done</span>
+                <span class="btn-text"><i class="fas fa-paper-plane"></i> Submit Topup</span>
                 <span class="btn-spinner hidden"><span class="spinner"></span></span>
             </button>
-            <button class="btn btn-ghost" id="topupBack3"><i class="fas fa-arrow-left"></i> Cancel</button>
+            <button class="btn btn-ghost" id="topupBack3"><i class="fas fa-arrow-left"></i> Back</button>
         </div>
     </div>
 </div>
@@ -1565,16 +1561,50 @@ function goToTopupStep(step) {
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 }
 window.resetTopupSteps = () => {
-    const txEl = document.getElementById('topupTx');
-    if (txEl) txEl.value = '';
+    document.getElementById('topupTx').value = '';
     setupTopupLock();
     goToTopupStep(1);
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 };
 
-import('/assets/js/nk-pay-core.js?v=20261209').then((m) => {
-    m._0x7c3b({ backendFetch, toast, setLoading, refreshData, closeModal, goToTopupStep, resetSteps: () => window.resetTopupSteps() });
-});
+document.getElementById('topupNext1').onclick = () => {
+    const esewaId = document.getElementById('topupEsewa').value.trim();
+    if (!esewaId) return toast('Enter your eSewa number', 'error');
+    // src by SRT X CHEATS. Copy right SRT X CHEATS
+    goToTopupStep(2);
+};
+document.getElementById('topupNext2').onclick = () => {
+    const amount = parseInt(document.getElementById('topupAmount').value, 10);
+    if (!amount || amount < 50) return toast('Enter a valid amount (min Rs 50)', 'error');
+    // src by SRT X CHEATS. Copy right SRT X CHEATS
+    goToTopupStep(3);
+};
+document.getElementById('topupBack2').onclick = () => goToTopupStep(1);
+document.getElementById('topupBack3').onclick = () => goToTopupStep(2);
+
+// src by SRT X CHEATS. Copy right SRT X CHEATS
+const topupBtn = document.getElementById('submitTopup');
+topupBtn.onclick = async () => {
+    const amount = parseInt(document.getElementById('topupAmount').value, 10);
+    const esewaId = document.getElementById('topupEsewa').value.trim();
+    const txCode = document.getElementById('topupTx').value.trim();
+    // src by SRT X CHEATS. Copy right SRT X CHEATS
+    if (!amount || !esewaId || !txCode) return toast('Fill all fields', 'error');
+    // the transaction-code rules are checked on the server only (never shown here); the server's answer is toasted below
+    setLoading(topupBtn, true);
+    try {
+        await backendFetch('/api/user/topup', { method: 'POST', body: JSON.stringify({ amount, esewaId, txCode }) });
+        toast('Submitted — awaiting admin approval', 'success');
+        // src by SRT X CHEATS. Copy right SRT X CHEATS
+        closeModal('topupModal');
+        window.resetTopupSteps();
+    } catch (e) {
+        toast(e.message, 'error');
+    } finally {
+        // src by SRT X CHEATS. Copy right SRT X CHEATS
+        setLoading(topupBtn, false);
+    }
+};
 
 const reportBtn = document.getElementById('submitReport');
 // src by SRT X CHEATS. Copy right SRT X CHEATS
