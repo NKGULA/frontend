@@ -17,7 +17,7 @@ $fxOff    = ($bodyClass ?? '') === 'boot-body';
 $siteUrl   = SITE_URL;
 $siteName  = SITE_NAME;
 // src by SRT X CHEATS. Copy right SRT X CHEATS
-$siteIcon  = $siteUrl . '/assets/img/logo.png';
+$siteIcon  = $siteUrl . '/assets/img/logo.png?v=20261210';
 $seoDesc   = $metaDescription ?? 'NK STORE — Nepal\'s trusted panel seller and Glory Bot seller. Android panel, NonRoot panel, Root panel and iOS panel. Buy instantly.';
 $seoPath   = $canonicalPath ?? parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 $seoUrl    = $siteUrl . ($seoPath === '/index.php' ? '/' : $seoPath);
