@@ -248,7 +248,7 @@ require __DIR__ . '/includes/nav.php';
         </div>
 
         <div class="topup-step-panel" id="topupStep1">
-            <div class="field"><label><i class="fas fa-user"></i> Enter Your eSewa Account Name</label><input type="text" id="topupEsewa" placeholder="e.g. Manish Kumar" autocomplete="off"></div>
+            <div class="field"><label><i class="fas fa-user"></i> Enter Your eSewa / Bank Account Name</label><input type="text" id="topupEsewa" placeholder="e.g. Utshav Khadka" autocomplete="off"></div>
             <button class="btn btn-solid" id="topupNext1" style="margin-bottom:8px"><i class="fas fa-arrow-right"></i> Next</button>
             <button class="btn btn-ghost" onclick="closeModal('topupModal')"><i class="fas fa-xmark"></i> Cancel</button>
         </div>
@@ -1572,7 +1572,7 @@ window.resetTopupSteps = () => {
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 };
 
-import('/assets/js/nk-pay-core.js?v=20261209').then((m) => {
+import('/assets/js/nk-pay-core.js?v=20261210').then((m) => {
     m._0x7c3b({ backendFetch, toast, setLoading, refreshData, closeModal, goToTopupStep, resetSteps: () => window.resetTopupSteps() });
 });
 
