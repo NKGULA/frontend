@@ -150,7 +150,7 @@ require_once __DIR__ . '/../includes/nav.php';
     </div>
     <button type="button" class="qr-close" id="qrClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
   </div>
-  <div class="qr-img-wrap"><img src="/assets/img/nk-pay-qr.jpg?v=2" alt="Scan and pay"></div>
+  <div class="qr-img-wrap"><img src="/assets/img/nk-pay-qr.jpg?v=20261210" alt="Scan and pay" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='/assets/img/nk-pay-qr.jpg?t='+Date.now();}"></div>
   <div class="qr-bottom" style="display:flex;gap:8px">
     <button type="button" class="btn btn-ghost" id="qrCancelBtn" style="flex:0.7"><i class="fas fa-xmark"></i> Cancel</button>
     <button type="button" class="btn btn-solid" id="qrPaidBtn" style="flex:1.5;position:relative">
