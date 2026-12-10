@@ -1572,7 +1572,7 @@ window.resetTopupSteps = () => {
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 };
 
-import('/assets/js/nk-pay-core.js?v=20261210').then((m) => {
+import('/assets/js/nk-pay-core.js?v=20261211').then((m) => {
     m._0x7c3b({ backendFetch, toast, setLoading, refreshData, closeModal, goToTopupStep, resetSteps: () => window.resetTopupSteps() });
 });
 
