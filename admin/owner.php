@@ -72,7 +72,7 @@ require_once __DIR__ . '/../includes/nav.php';
 .ap-progress-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,var(--neon-purple),var(--neon-green));transition:width .35s ease}
 .ap-badge-circle{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;animation:apScaleIn .35s ease}
 .ap-badge-ok{background:rgba(61,220,151,.14);border:2px solid var(--neon-green);color:var(--neon-green);box-shadow:0 0 24px rgba(61,220,151,.25)}
-.ap-badge-fail{background:rgba(245,114,111,.14);border:2px solid var(--neon-red);color:var(--neon-red);box-shadow:0 0 24px rgba(245,114,111,.22)}
+.ap-badge-fail{background:rgba(255,176,32,.14);border:2px solid var(--neon-amber);color:var(--neon-amber);box-shadow:0 0 24px rgba(255,176,32,.22)}
 .ap-congrats-amt{font-family:var(--font-mono);font-size:26px;font-weight:900;color:var(--neon-green);margin:4px 0 8px}
 </style>
 
@@ -200,15 +200,15 @@ require_once __DIR__ . '/../includes/nav.php';
       </button>
     </div>
 
-    <!-- VIEW 3: REJECTED DIRECTLY (UNMATCHED AFTER 20 CHECKS) -->
+    <!-- VIEW 3: WAITING FOR ADMIN APPROVAL (UNMATCHED AFTER 20 CHECKS) -->
     <div id="apViewRejected" class="hidden">
-      <div class="ap-badge-circle ap-badge-fail"><i class="fas fa-xmark"></i></div>
-      <div class="prompt-header" style="justify-content:center;color:var(--neon-red)">PAYMENT REJECTED</div>
-      <div class="pending-note" id="apRejectMsg" style="text-align:center;margin-bottom:14px;border-color:rgba(245,114,111,.4);background:rgba(245,114,111,.08)">
-        Could not auto-match payment after 20 checks (60s).<br>Order rejected &mdash; no balance added.
+      <div class="ap-badge-circle ap-badge-fail"><i class="fas fa-hourglass-half"></i></div>
+      <div class="prompt-header" style="justify-content:center;color:var(--neon-amber)">WAITING FOR ADMIN APPROVAL</div>
+      <div class="pending-note" id="apRejectMsg" style="text-align:center;margin-bottom:14px;border-color:rgba(255,176,32,.4);background:rgba(255,176,32,.08)">
+        Could not auto-verify after 20 checks (60s).<br>Your request is now <strong>Waiting for Admin Approval</strong>.
       </div>
       <button type="button" class="btn btn-ghost" id="apRejectCloseBtn" style="width:100%">
-        <i class="fas fa-xmark"></i> Close
+        <i class="fas fa-check"></i> OK
       </button>
     </div>
   </div>
@@ -244,7 +244,7 @@ require_once __DIR__ . '/../includes/nav.php';
 <script type="module">
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 import { requireAuth, getData, toast, backendFetch, cacheClear } from '/assets/js/app.js?v=20261112-1';
-import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261210';
+import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261211';
 
 const AMOUNT_PRESETS = [100, 300, 500, 1000, 2000, 5000];
 // src by SRT X CHEATS. Copy right SRT X CHEATS
