@@ -73,7 +73,8 @@ require_once __DIR__ . '/../includes/nav.php';
 .ap-badge-circle{width:64px;height:64px;margin:6px auto 12px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;animation:apScaleIn .35s ease}
 .ap-badge-ok{background:rgba(61,220,151,.14);border:2px solid var(--neon-green);color:var(--neon-green);box-shadow:0 0 24px rgba(61,220,151,.25)}
 .ap-badge-fail{background:rgba(255,176,32,.14);border:2px solid var(--neon-amber);color:var(--neon-amber);box-shadow:0 0 24px rgba(255,176,32,.22)}
-.ap-congrats-amt{font-family:var(--font-mono);font-size:26px;font-weight:900;color:var(--neon-green);margin:4px 0 8px}
+.ap-congrats-amt{font-family:var(--font-mono);font-size:28px;font-weight:900;color:var(--neon-green);margin:4px 0 4px;animation:apTickPop .45s ease}
+.ap-congrats-name{font-size:14px;font-weight:800;color:var(--text-primary);margin-bottom:10px;padding:5px 12px;display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:rgba(61,220,151,.10);border:1px solid rgba(61,220,151,.3);animation:apScaleIn .4s ease}
 </style>
 
 <main class="page-shell">
@@ -105,7 +106,7 @@ require_once __DIR__ . '/../includes/nav.php';
     <div class="amt-section-label" style="margin-top:14px">Payment method (Instant Auto-Verify)</div>
     <div class="amt-chip-grid" id="methodPresets">
       <button type="button" class="amt-chip active" data-method="esewa" data-cur="NPR" data-label="eSewa"><i class="fas fa-wallet" style="color:var(--neon-green)"></i> eSewa</button>
-      <button type="button" class="amt-chip" data-method="upi" data-cur="INR" data-label="UPI / PhonePe"><i class="fas fa-mobile-screen" style="color:var(--neon-amber)"></i> UPI / GPay</button>
+      <button type="button" class="amt-chip" data-method="khalti" data-cur="NPR" data-label="Khalti"><i class="fas fa-wallet" style="color:#ef4444"></i> Khalti</button>
       <button type="button" class="amt-chip" data-method="binance" data-cur="USD" data-label="Binance USDT"><i class="fas fa-coins" style="color:#f0b90b"></i> Binance</button>
     </div>
 
@@ -150,7 +151,7 @@ require_once __DIR__ . '/../includes/nav.php';
     </div>
     <button type="button" class="qr-close" id="qrClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
   </div>
-  <div class="qr-img-wrap"><img src="/assets/img/nk-pay-qr.jpg?v=20261210" alt="Scan and pay" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='/assets/img/nk-pay-qr.jpg?t='+Date.now();}"></div>
+  <div class="qr-img-wrap"><img id="qrPayImg" src="/assets/img/esewa-qr.jpg?v=20261213" alt="Scan and pay" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='/assets/img/nk-pay-qr.jpg?t='+Date.now();}"></div>
   <div class="qr-bottom" style="display:flex;gap:8px">
     <button type="button" class="btn btn-ghost" id="qrCancelBtn" style="flex:0.7"><i class="fas fa-xmark"></i> Cancel</button>
     <button type="button" class="btn btn-solid" id="qrPaidBtn" style="flex:1.5;position:relative">
@@ -191,6 +192,7 @@ require_once __DIR__ . '/../includes/nav.php';
       <div class="ap-badge-circle ap-badge-ok"><i class="fas fa-check"></i></div>
       <div class="prompt-header" style="justify-content:center;color:var(--neon-green)">CONGRATULATIONS!</div>
       <div class="ap-congrats-amt" id="apCongratsAmt">+ NRP 0</div>
+      <div id="apCongratsName" class="ap-congrats-name hidden"></div>
       <div class="pending-note" style="text-align:center;margin-bottom:14px;border-color:rgba(61,220,151,.35);background:rgba(61,220,151,.08)">
         Amount automatically verified &amp; added to your wallet.<br>
         New Balance: <strong id="apCongratsBal" style="color:var(--neon-amber)">NRP 0</strong>
@@ -244,7 +246,7 @@ require_once __DIR__ . '/../includes/nav.php';
 <script type="module">
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 import { requireAuth, getData, toast, backendFetch, cacheClear } from '/assets/js/app.js?v=20261112-1';
-import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261211';
+import { _0x9e1a } from '/assets/js/nk-pay-core.js?v=20261213';
 
 const AMOUNT_PRESETS = [100, 300, 500, 1000, 2000, 5000];
 // src by SRT X CHEATS. Copy right SRT X CHEATS

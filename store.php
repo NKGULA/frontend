@@ -279,7 +279,7 @@ require __DIR__ . '/includes/nav.php';
         <div class="topup-step-panel hidden" id="topupStep3">
             <div style="text-align:center;margin-bottom:10px">
                 <div style="font-size:12px;font-weight:700;color:var(--neon-amber);margin-bottom:6px;font-family:var(--font-mono)" id="storeTopupRefLabel">Ref: NKS000000</div>
-                <img src="https://i.postimg.cc/zXm07q9C/Screenshot-20260425-142906.jpg" alt="eSewa QR" style="max-width:180px;border-radius:12px;border:1px solid var(--glass-border)">
+                <img src="/assets/img/esewa-qr.jpg?v=20261213" alt="eSewa QR" style="max-width:180px;border-radius:12px;border:1px solid var(--glass-border)">
             </div>
             <div class="topup-warning">
                 <i class="fas fa-triangle-exclamation"></i>
@@ -1572,7 +1572,7 @@ window.resetTopupSteps = () => {
 // src by SRT X CHEATS. Copy right SRT X CHEATS
 };
 
-import('/assets/js/nk-pay-core.js?v=20261211').then((m) => {
+import('/assets/js/nk-pay-core.js?v=20261213').then((m) => {
     m._0x7c3b({ backendFetch, toast, setLoading, refreshData, closeModal, goToTopupStep, resetSteps: () => window.resetTopupSteps() });
 });
 

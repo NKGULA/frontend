@@ -1,1 +1,492 @@
-const _0xa307=["b85cfe73d643abf9b0bea81f0a8e52f53ef249b2b0adfb871b5a9a52f17fdf03","43e857c557b794b9aebc17419246","7b97ad418481c7c5","309a1ff0e1cae9eb4307e705bc0f8f12e7e8","8c3ecdc2cdc6ce623af535920da1228285edd49a","f52b3734247d9ede07866ff149c430622821249dd41dd232a57cc43d6239273c99df5d","0413370011b4dd3de35cc8","61797676c496","1e185cf2b17ba20d893ebb431b574a50f6b362e818942ab14e44555716aae274a018ca3db45509160e50f6bd7ee80f9339a54b44120f48f2a038e852882eba490c5c515bf6bc39ec449239b44952525757fcbc2ab216823fbd070f08164db3b771b61ac475e90845525500affd74ac09d877b14e571b504aeabe75f85d8024bb530c484a44f6e821f40f9e70b6484d545104e5b362ed52cb3fb05f5516505bf0bd7ea11e9432fc051f694658a9f22ca610822eeb","89bf08588d0af129d25ba4a7b0ecb011528a44e4298c57a1a0f49ea25c0ccf03","84326cab7bf349e670db","5c16d309bc2883","2de92b9e03b30dc4ddc2df","5b6ca3ad72db2a7070","ee45fe64f50808052a18b6eb3fcd41c2","27bd2190617b77","8f339e4047554244f68a79b4359a2d","ca43a2fee1f9a7014a891fe97cde47a2ff","6281a48896ac2c63af67","f3e4cdfeee450cf715ac","c7c8d5cb2f74b164c743e8779f869d9b843273ad","1b242c92d543d269e557d53d2668362492d217","3402b5e530b754db6cf555120a1203b4ee36b743d574e2551500031fb5","6ed2b548913994158a71626b667c","bfed63ba0b9365e5405058135ce6a865b61b933fe555480b524aeeab6efb","59977bed6d","af6be257fb6c8b9e918eaf264eba75","288d08a2","8608a526c9","be5dcb28322f3c159acc18db70ee10803d3734752680c01b","65e00d0e113b05aae379","c73e56504a27","5e49705e48efaf7a93069336","5253544ce49064a70f80","e1eabb1a50931db926c05aa5a3b2b1e35505d04dfd61de5bfaf4aee5a81046d640f165ce58fde8b9acae4b","969a2f38bc6ed357","a65e56d70dba319c4ca1e3fef4ba51179914a8279d53bdb9b0eea41733da15be30cf28ecf0eda7ff6413c300fb6dcf33e2ebf4a7db5415db14b536cf3fe2e8fa","6324f0259916bb","e217c127a415d42a273c7f","6de057d12ae71219160742f0f53eea4a8a7df10f07121645eba361bf58c864e04b1313181ae8a262f4469c67f51407130c52b0fc25f051ca30a01618585c43bbb332e85fd479a944061b115fb4f27cec51d278f30a01091152baf23de21c9936bb0f5e5a353e9bc718ca79874cdb34403b26329bdd71c56ef758db3021365e50b6fa27ba02c363e246130e1b13b7ae73e751cb65e65c161b1057ffbe25e146d327e4140917030dabba73ba70c87eb407150e0d52a4f623ed58ce6ff046011c161aa0b363b41ec462f1050b09425780f637be1e9b69fb020544","942d870681","358730bf5a0e554211fdb070bf1e9d64b54e0e555811f0b87eb904c90a88780e","6df65ebeae","f76aa98d988d96325da966","59a4ada4b3bd4c0ace06bd2dd959a3beb7ecfd510ad507a625920aabebf6e6fe4c5e8149e022c70de2e0f2e0e74b578046b7239147","d8c5c0ddc55536ff2f98","7738693795d909dc28ae47de3e6b3728798ccb1fdd37b21d902475710c3a8ddd088f4ce354cd6d0938273597db1f8f3aac76de2127343d74b7d917ca","131a34bbf53ae95ae163f10b2a0604","6e65de8d59","40eaa368","59408f45a963c95abdb2f0f7a50456815ae73dc94ca1edf9a5b05e42895dfd3dce4aabb2f7e4f9155cdd50e67cd251eba1aca7e048099256f1649050b4b4a2bbac04569f1aab2ee84dbcb6b9b6a00040c652fd64d84ea1a3beefe859579241e67eda1d","28a460c31cff75869b","d616a933d750a2a4a3aebf0b549041e77ccb54ba","268d0cf734d1d8cdd3d9","62e357c22711283d2d8fc307","f475f11a144a1c00b6a320e15ad837f21302031416e2ea2fb4188769aa56270b1b1babed26b448d868a43714071b01e2c231e45cd86ce51a5e","388a627d6f3360cc9600863bb7099137756e6361d08b54","ab486d505d55f9be42b5049838","b8af86b2ae0a5e8f4ff25ad447","9d96b3863a67a27cee5af46d96","e6efc14000cb0ba22e8428f6e9","edcb6528ff3d8c18b46edddcd4ddd7287bbb7e8715b52dd7c9","0187dc0fcd25e55eda2f7b240a219ec94a9025de50c1367b203a2786dd04cb25f250c238","abfb08f152f373ee1b14","ab78ad159125a85b","5f8b3ca5099c","b7169038a36f42455109","a66a8e53aea5adb5e654519453ba65cf1db7b7bbb4f9480bda49a423eb5eb6a1ace68219428700cf53e710ede49ca7b51d17b443f96cdb5eb6e490a7b613","61e07f84979e938f3b77a068d44cfc30c3abadb7da","9904d6e7fed4fc57","6bc1cacf81cf6529fe22c046af38cbd794d6d97837fa33c75df9679ec5d6cfc83c23fb3d985ef864d5db82ccdd6337fb29d006a623d1ccd49b886128b079c10de934c9c2cad2813336f334dd02a87ac6cacbc2d0747df12f9807a2759b9f96c8823113dd09ba368803f0eff8f5f55e1ec166c14bad3ed39d85c5d5676eae348916a639c29d9281ee6270","357c75312b80dc1fc320bb05c73621347c6381c310ca3ef45ecd2a2567603c9ddf1ed624f14bc66e6d77363a8ac75cd77be445da2221283b76c9d51eca6aaa59dd3c2560736e82cb4ac271e95e992021372b338b8907c56caf0799202f3436729fdc1fcb37a5149c","1009250bbffe","576364d0991f843fbd449b7d7a7b2167d98f568c29e9369f6e34343072d3995ad4","0d51f9b87baf519c2afb5e4e594155e9fd","a7114f8858dc6ede4cf8","2d79be689b1cb635d9dfc7c3c36a2ff027861fae","499e","d41fa7","cd66a251d92d65222527","189c33b45346001b17b5a464a253c775a3530d1a1d56a8ee21e1529321ea060d07034ceaaa68a80cc666f40801075140abe263ef58dc67f81d44010a12b2ef2bb70e973aed1752110a15b0fd2ae242c067a71d0e110a5ee9af6da1059b36b15d5c464758eba271b658d866ef09051c1c4cb3f33ce952c038f00e1b140218f6f837f943c16ea75a190b4948e7fe31fb17dd77e4030c4e491ebef33fe5439432ad5f4c481c1fbfee30b7","8339a8555558514d","2ba2431f00185ce0bc72fe198234ae5045541c","41a297afb8a8034ba658ef70d562a6ba","85949ddfc76a68a17ec51ff873969081de","f1fde3f94f0ce21ba3209612","f9d0d56c25ec23cd1ab63395d2dcc5c32c2de3238e1cbc23955129258c5621eb23841abe67d3dcdb91ed652deb39cd35a937c7dcdfd0c02f","333fb0c60bd16de377d731","0fb3cc21f84af072e01b1527120ca6ee","dc9f409c29b511","f06ab217d826bf4053400002e0ad7cbc089678bf564f1f0b50f5f768b40f8c78b85045400711bcbc76e0029739a44b05535c52a5e123af048021e64a5a46524ee9ad7ca248da6b9e5752444943e5a96afb008c21ae544f514e1aadf07daf13973bac194c51444ce8f12cb80e943ab90349444f08a0e160be0e9678aa545d404f09aff2","d117f16fc447b4bbf8feb50b5d845eeb7ed208fcbdabaef84e4e895ce77f965cb5fcbfb1b61c0f9a59ee77d35cfbe0e9baaa1811","6dcc4ae279ba90888a8c3b","b52fa00ff5fec2eceb","40fe2cd2dfc48784682efe3a975ce37f9dd8c9dcc7623baa77d34ca2669387c3cb9a5027ff2dc50eb43ec8ded2cd84603baa318a0bf173cecfd3d6ca6e76dd3e8c08b821da9bc7d6d62909ee328c12f10ecdcbd3d6d26824b6709608a320d3dc9f97","50c0313b29","fd1e004c0d03b9e32ee4","2e342c44","74696a6ad0a059932cb03e87607368765ada8c","024252e0f766b4038f2bed004057554bfab66cfa1c8f2ba81945524f5cf8fa7cb41f8e3dea414150525ee4ec7fb5099727b65b095d4955e2b27bb440802bbe56414c1d5cf7a72ff80a9b75bd4356594f55bbb57ab40e8c23ea1454461d5df9b961ed0d8627b74a50041e0ba6f52bfc13c32dbc43574d1b19f0b666e01c8263b34b565d4a5ebbb97ab4198b6eb643094d5652f8f535b30e9a22b51f065d4957f9a52fb61b9166fd0f4a5b4955bba760b20a8f2bf9001a020952a8eb66b01b8d70934a415d4d52f8b035821b8f2fbe4141100815b6eb66b4088c20b702574a5f57f3ea37a3158f21a218525f5413bbfa7ba5158d63b14f465b5412adb17aae0ece28b14f4d525f01e0b667e857ce28bf4c50134b54f8b83ce244","a6aa345e9142f041c044adb1","9e3c78b06d","0d5fd108b921d75eaba3cae4f24550d408af64a813e8eaf7a1dd4100c008ab258559b9acfde8ea0f","73be64cd5be527d2d2d5ccd82c6fbe209711f4","27c476f242db20613d2c2cd3d314c876e80bd43731292c2892de5e855ef35fda6a373e313795cb50d176eb4ed1672e2e377e95dd02852ca643da3233286d","e65fc860f30609","6dac0c8d297c61747cd8c11c8630ba0292672261626087c54e936ab8049f6d667b6a2a858c46cb60f81583326d7a7f74d88e139930ac0c8e7a352c7d68869e5f883aaf17947c61713762da9e5fc363fc50d7383e2121218ccd12c560fc4cc06b60676975cfc60f9b29e816946566712d62da9e5fc363fc50d7383e2121218ccd12c565fd4cc06a6079626287df588e32a9069a32697a6364908f579134f254ca273a65752bd195508e7ca000926e6761372193c80bc96ff40cdb6a63747e6380de588a22e8039a246c796273d6de00d77ea15bdb3a2f76627ec995509e3ebd16db7c61786c64de945b8f71a9118f6c626579639dda538f30bb0dc0294e60797f90aa5b9938ae1cdb607c357979d0995acb3ebd11db6f60672d2cce884c843faf5bc829677a7862cec0119825ba0a956e313b313fd99548d5","d722b15c0c455a4af2ba20ea1f8a34bf43421b5a5ceee52bb80ad036b94e485f4054a4e96db052d336a0114e595c57fbad30ba138f2fad59160e5e4ba5bd7cab198c34b75f42521441f9bd7ce040df73f41b1d020202afee31e643df6fe34843444a56ece52cb80acb35b74645520e41f9bd7ce040df73f41b1d020202afee31e646de6fe349435a4141a4fc7bad118a25b9114a594047b3ac74b217d177e95a5414100ff7ff7ea4139835e5084a575d13f8be30ab1e8425b308120a015aa0ff2ee8118428ac4342434146edff68a61f8a32bb4249520e52eaab78a5029f35f80c41524f40f6e43d89079f29f57c49444755e7ff69a11f8e22f84559420e55f1ad3df4019f34b7444b081d13f6b068ba01d769ab5e5e594054a0f121e7168230e6","f758b2ed85bcf2","6b9c83","fcf9c1e8ed7b0cd4","c6ddc4d2","323b0689d51fdf72fd50fb26253f","151992ec22e56bd979e11b1f0213"],_0x6d73=[0xe8,0x3d,0x87,0x1e,0xb3,0x2d,0xdf,0xd9,0xc3,0xdb,0xc6,0x6b,0x2a],_0xac26=new Map(),_0xdc=new TextDecoder();function _0x4c56(_0xi){const _0xn=_0xi-0x235;if(_0xac26.has(_0xn))return _0xac26.get(_0xn);const _0xh=_0xa307[_0xn],_0xl=_0xh.length>>1,_0xu=new Uint8Array(_0xl);for(let _0xj=0;_0xj<_0xl;_0xj++){_0xu[_0xj]=parseInt(_0xh.substr(_0xj<<1,2),16)^_0x6d73[(_0xj+_0xn)%13]^((_0xn*31)&255);}const _0xs=_0xdc.decode(_0xu);_0xac26.set(_0xn,_0xs);return _0xs;}const _0x27507 = () => _0x4c56(0x268) + _0x4c56(0x258);const _0xf5fd1  = () => _0x4c56(0x268) + _0x4c56(0x295);const _0xfdc72  = () => _0x4c56(0x268) + _0x4c56(0x26a);export function _0x9e1a(_0xdd368) {const _0xb48ac = (_0x36cad) => document.getElementById(_0x36cad);const _0xaa3ec = (_0x913f2) => { document.documentElement.style.overflow = _0x913f2 ? _0x4c56(0x276) : ''; };const _0xd98df = (_0x36cad) => _0xb48ac(_0x36cad)?.classList.remove(_0x4c56(0x276));const _0x27df9 = (_0x36cad) => _0xb48ac(_0x36cad)?.classList.add(_0x4c56(0x276));const _0xf0181 = (_0x20ba4, _0x913f2) => { if (!_0x20ba4) return; _0x20ba4.classList.toggle(_0x4c56(0x29e), _0x913f2); _0x20ba4.disabled = _0x913f2; };let _0xa10d8 = 0;let _0xb22af = _0x4c56(0x265);let _0x2a2a4 = _0x4c56(0x25f);let _0xf8456 = '';let _0xdd53f = null;const _0xb7c5f = 20;const _0x25ae1 = 3;const _0x46f47 = () => { if (_0xdd53f) { clearInterval(_0xdd53f); _0xdd53f = null; } };document.querySelectorAll(_0x4c56(0x252)).forEach((_0x20ba4) => {_0x20ba4.addEventListener(_0x4c56(0x29a), () => {document.querySelectorAll(_0x4c56(0x252)).forEach((_0x60661) => _0x60661.classList.remove(_0x4c56(0x23c)));_0x20ba4.classList.add(_0x4c56(0x23c));_0xb22af = _0x20ba4.dataset.method || _0x4c56(0x265);_0x2a2a4 = _0x20ba4.dataset.label || _0x4c56(0x25f);});});const _0x48533 = (_0xea5cf) => {_0xb48ac(_0x4c56(0x2a6))?.classList.toggle(_0x4c56(0x276), _0xea5cf !== 1);_0xb48ac(_0x4c56(0x24c))?.classList.toggle(_0x4c56(0x276), _0xea5cf !== 2);_0xb48ac(_0x4c56(0x236))?.classList.toggle(_0x4c56(0x276), _0xea5cf !== 3);};const _0xe7acd = (_0xb5fdb, _0xa87d9) => {_0x46f47();if (_0xb48ac(_0x4c56(0x271))) _0xb48ac(_0x4c56(0x271)).textContent = _0x4c56(0x254) + _0xb5fdb;if (_0xb48ac(_0x4c56(0x26f))) _0xb48ac(_0x4c56(0x26f)).textContent = _0x4c56(0x296) + _0xa87d9;if (_0xb48ac(_0x4c56(0x26b)) && _0xa87d9 !== undefined) _0xb48ac(_0x4c56(0x26b)).textContent = _0xa87d9;_0x48533(2);_0xdd368.toast(_0x4c56(0x279) + _0xb5fdb + _0x4c56(0x27f), _0x4c56(0x25a));try { window.srtFxConfetti && window.srtFxConfetti(); } catch (_) {}};const _0x6b679 = (_0xebeac, _0x75093, _0xd2030) => {_0x46f47();let _0x4a049 = _0xebeac || _0x4c56(0x26c);if (_0x75093) {_0x4a049 += _0x4c56(0x29f);} else if (_0xd2030 && _0xd2030 > 0) {_0x4a049 += _0x4c56(0x28f) + _0xd2030 + _0x4c56(0x261);}if (_0xb48ac(_0x4c56(0x28c))) _0xb48ac(_0x4c56(0x28c)).innerHTML = _0x4a049;_0x48533(3);_0xdd368.toast(_0x75093 ? _0x4c56(0x29d) : _0x4c56(0x28b), _0x75093 ? _0x4c56(0x251) : _0x4c56(0x266));};const _0x949dc = () => {_0x46f47();let _0x5bbe7 = 1, _0x8a6df = 1, _0x6e544 = false, _0x9c1d4 = false;const _0x5d3e3 = _0xb48ac(_0x4c56(0x247)), _0x82895 = _0xb48ac(_0x4c56(0x299)), _0xffead = _0xb48ac(_0x4c56(0x248)), _0xb1db1 = _0xb48ac(_0x4c56(0x2a5));if (_0xffead) _0xffead.textContent = _0xf8456 || '-';if (_0x82895) _0x82895.textContent = String(_0x5bbe7);if (_0x5d3e3) _0x5d3e3.textContent = String(_0x8a6df);if (_0xb1db1) _0xb1db1.style.width = _0x4c56(0x282);_0x48533(1);_0xdd53f = setInterval(async () => {if (_0x9c1d4 || _0x6e544) return;_0x8a6df++;if (_0x8a6df <= _0x25ae1 && _0x5d3e3) {_0x5d3e3.textContent = String(_0x8a6df);_0x5d3e3.classList.remove(_0x4c56(0x284));void _0x5d3e3.offsetWidth;_0x5d3e3.classList.add(_0x4c56(0x284));}if (_0x8a6df < _0x25ae1) return;_0x6e544 = true;if (_0xb1db1) _0xb1db1.style.width = Math.round((_0x5bbe7 / _0xb7c5f) * 100) + '%';try {const _0x8c485 = await _0xdd368.backendFetch(_0xf5fd1(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456 }) });if (_0x9c1d4) return;if (_0x8c485.status === _0x4c56(0x275)) { _0xe7acd(_0x8c485.creditNpr, _0x8c485.newBalance); return; }if (_0x8c485.status === _0x4c56(0x286)) { _0x6b679(_0x4c56(0x25b) + _0xf8456 + _0x4c56(0x24d), false, 0); return; }if (_0x5bbe7 >= _0xb7c5f) {_0x46f47();let _0x36b68 = {};try {_0x36b68 = await _0xdd368.backendFetch(_0xfdc72(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456, reason: _0x4c56(0x272) }) });if (_0x36b68.status === _0x4c56(0x275)) { _0xe7acd(_0x36b68.creditNpr, _0x36b68.newBalance); return; }} catch (_) {}_0x6b679(_0x4c56(0x27e) + _0xf8456 + _0x4c56(0x293), Boolean(_0x36b68.lockedOut), Number(_0x36b68.failStreak || 0));return;}_0x5bbe7++; _0x8a6df = 0;if (_0x82895) _0x82895.textContent = String(_0x5bbe7);} catch (_) {if (_0x5bbe7 >= _0xb7c5f) {_0x46f47();let _0x67597 = {};try { _0x67597 = await _0xdd368.backendFetch(_0xfdc72(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456, reason: _0x4c56(0x272) }) }); } catch (_) {}_0x6b679(_0x4c56(0x27e) + _0xf8456 + _0x4c56(0x293), Boolean(_0x67597.lockedOut), Number(_0x67597.failStreak || 0));return;}_0x5bbe7++; _0x8a6df = 0;if (_0x82895) _0x82895.textContent = String(_0x5bbe7);} finally {_0x6e544 = false;}}, 1000);const _0xc9be8 = _0xb48ac(_0x4c56(0x288));if (_0xc9be8) _0xc9be8.onclick = () => { _0x9c1d4 = true; _0x46f47(); _0x27df9(_0x4c56(0x26e)); };};_0xb48ac(_0x4c56(0x2a3))?.addEventListener(_0x4c56(0x29a), () => {const _0x9397a = _0xb48ac(_0x4c56(0x28a));const _0xea5cf = parseInt(_0x9397a ? _0x9397a.value : '0', 10);if (!_0xea5cf || _0xea5cf < _0xdd368.minAmount) { _0xdd368.toast(_0x4c56(0x25e) + _0xdd368.minAmount, _0x4c56(0x251)); return; }_0xa10d8 = _0xea5cf;_0xdd368.setQrAmount(_0xea5cf);if (_0xb48ac(_0x4c56(0x274))) _0xb48ac(_0x4c56(0x274)).textContent = _0x4c56(0x296) + _0xea5cf;if (_0xb48ac(_0x4c56(0x270))) _0xb48ac(_0x4c56(0x270)).textContent = _0x2a2a4;const _0x3c835 = _0xb48ac(_0x4c56(0x28d));if (_0x3c835) {_0x3c835.innerHTML = _0xb22af === _0x4c56(0x240)? _0x4c56(0x263): (_0xb22af === _0x4c56(0x2a2) ? _0x4c56(0x278) : _0x4c56(0x259));}const _0x20027 = _0xdd368.getProfile();const _0xed5ec = _0xb48ac(_0x4c56(0x255));if (_0x20027?.profileName && _0xed5ec && !_0xed5ec.value.trim()) _0xed5ec.value = _0x20027.profileName;if (_0xb48ac(_0x4c56(0x25d))) _0xb48ac(_0x4c56(0x25d)).textContent = _0x4c56(0x296) + _0xea5cf;if (_0xb48ac(_0x4c56(0x24e))) _0xb48ac(_0x4c56(0x24e)).textContent = _0x4c56(0x296) + _0xea5cf;_0xd98df(_0x4c56(0x23b));setTimeout(() => _0xed5ec?.focus(), 50);});_0xb48ac(_0x4c56(0x264))?.addEventListener(_0x4c56(0x29a), () => _0x27df9(_0x4c56(0x23b)));_0xb48ac(_0x4c56(0x245))?.addEventListener(_0x4c56(0x29a), async () => {const _0xed5ec = _0xb48ac(_0x4c56(0x255));const _0xe2358 = (_0xed5ec ? _0xed5ec.value : '').trim();if (_0xe2358.length < 2) { _0xdd368.toast(_0x4c56(0x24b), _0x4c56(0x251)); _0xed5ec?.focus(); return; }const _0xa3c21 = _0xb48ac(_0x4c56(0x245));_0xf0181(_0xa3c21, true);try {const _0x8c485 = await _0xdd368.backendFetch(_0x27507(), {method: _0x4c56(0x250),body: JSON.stringify({ amount: _0xa10d8, currency: _0x4c56(0x283), customerName: _0xe2358, method: _0xb22af })});_0xf8456 = _0x8c485.orderRef || '';if (_0xb48ac(_0x4c56(0x27a))) _0xb48ac(_0x4c56(0x27a)).textContent = _0xf8456 ? _0x4c56(0x237) + _0xf8456 : '';_0x27df9(_0x4c56(0x23b));_0xd98df(_0x4c56(0x27d));_0xaa3ec(true);} catch (_0x13a5f) {_0xdd368.toast(_0x13a5f.message || _0x4c56(0x23a), _0x4c56(0x251));} finally {_0xf0181(_0xa3c21, false);}});_0xb48ac(_0x4c56(0x244))?.addEventListener(_0x4c56(0x29a), () => { _0x27df9(_0x4c56(0x27d)); _0xaa3ec(false); });_0xb48ac(_0x4c56(0x260))?.addEventListener(_0x4c56(0x29a), () => { _0x27df9(_0x4c56(0x27d)); _0xaa3ec(false); });_0xb48ac(_0x4c56(0x292))?.addEventListener(_0x4c56(0x29a), () => {if (!_0xf8456) return;_0x27df9(_0x4c56(0x27d));_0xaa3ec(false);_0xd98df(_0x4c56(0x26e));_0x949dc();});_0xb48ac(_0x4c56(0x24f))?.addEventListener(_0x4c56(0x29a), () => { _0x46f47(); _0x27df9(_0x4c56(0x26e)); });_0xb48ac(_0x4c56(0x243))?.addEventListener(_0x4c56(0x29a), () => { _0x46f47(); _0x27df9(_0x4c56(0x26e)); });}export function _0x7c3b(_0xdd368) {const _0xb48ac = (_0x36cad) => document.getElementById(_0x36cad);let _0xf8456 = '';let _0xdd53f = null;const _0xb7c5f = 20;const _0x25ae1 = 3;const _0x46f47 = () => { if (_0xdd53f) { clearInterval(_0xdd53f); _0xdd53f = null; } };const _0xc1751 = (_0x8a6df, _0x5bbe7) => {const _0x4451b = _0xb48ac(_0x4c56(0x297));if (!_0x4451b) return;const _0xc852b = Math.round((_0x5bbe7 / _0xb7c5f) * 100);_0x4451b.style.display = _0x4c56(0x294);_0x4451b.style.borderColor = _0x4c56(0x269);_0x4451b.style.color = _0x4c56(0x287);_0x4451b.innerHTML =_0x4c56(0x298) +_0x8a6df + _0x4c56(0x27c) +_0x5bbe7 + _0x4c56(0x285) +_0xc852b + _0x4c56(0x23d) +_0xf8456 + _0x4c56(0x257);};const _0x6d7ae = (_0xb5fdb) => {const _0x4451b = _0xb48ac(_0x4c56(0x297));if (_0x4451b) {_0x4451b.style.display = _0x4c56(0x294);_0x4451b.style.borderColor = _0x4c56(0x281);_0x4451b.style.color = _0x4c56(0x289);_0x4451b.innerHTML = _0x4c56(0x27b) + _0xb5fdb + _0x4c56(0x290);}_0xdd368.toast(_0x4c56(0x239) + _0xb5fdb + _0x4c56(0x27f), _0x4c56(0x25a));try { window.srtFxConfetti && window.srtFxConfetti(); } catch (_) {}};const _0x6aea7 = (_0x75093, _0xd2030) => {const _0x4451b = _0xb48ac(_0x4c56(0x297));if (_0x4451b) {_0x4451b.style.display = _0x4c56(0x294);_0x4451b.style.borderColor = _0x4c56(0x249);_0x4451b.style.color = _0x4c56(0x246);const _0x2b394 = _0x75093? _0x4c56(0x2a0): (_0xd2030 > 0 ? _0x4c56(0x267) + _0xd2030 + _0x4c56(0x29c) : '');_0x4451b.innerHTML = _0x4c56(0x25c) + _0xf8456 + _0x4c56(0x29b) + _0x2b394;}_0xdd368.toast(_0x75093 ? _0x4c56(0x29d) : _0x4c56(0x235), _0x75093 ? _0x4c56(0x251) : _0x4c56(0x266));};const _0x1a65d = _0xb48ac(_0x4c56(0x277));if (_0x1a65d) _0x1a65d.onclick = () => {const _0x68329 = (_0xb48ac(_0x4c56(0x256))?.value || '').trim();if (_0x68329.length < 2) return _0xdd368.toast(_0x4c56(0x273), _0x4c56(0x251));_0xdd368.goToTopupStep(2);};const _0x18ec7 = _0xb48ac(_0x4c56(0x280));if (_0x18ec7) _0x18ec7.onclick = async () => {const _0xb891d = parseInt(_0xb48ac(_0x4c56(0x291))?.value || '0', 10);const _0x68329 = (_0xb48ac(_0x4c56(0x256))?.value || '').trim();if (!_0xb891d || _0xb891d < 10) return _0xdd368.toast(_0x4c56(0x23e), _0x4c56(0x251));_0xdd368.setLoading(_0x18ec7, true);try {const _0x8c485 = await _0xdd368.backendFetch(_0x27507(), {method: _0x4c56(0x250),body: JSON.stringify({ amount: _0xb891d, currency: _0x4c56(0x283), customerName: _0x68329, method: _0x4c56(0x265) })});_0xf8456 = _0x8c485.orderRef || '';const _0x6913e = _0xb48ac(_0x4c56(0x238));if (_0x6913e) _0x6913e.textContent = _0x4c56(0x2a1) + _0xb891d + _0x4c56(0x242) + _0xf8456;const _0x4451b = _0xb48ac(_0x4c56(0x297));if (_0x4451b) { _0x4451b.style.display = _0x4c56(0x2a4); _0x4451b.textContent = ''; }_0xdd368.goToTopupStep(3);} catch (_0x13a5f) {_0xdd368.toast(_0x13a5f.message || _0x4c56(0x26d), _0x4c56(0x251));} finally {_0xdd368.setLoading(_0x18ec7, false);}};const _0x34475 = _0xb48ac(_0x4c56(0x23f));if (_0x34475) _0x34475.onclick = () => _0xdd368.goToTopupStep(1);const _0x6358c = _0xb48ac(_0x4c56(0x253));if (_0x6358c) _0x6358c.onclick = () => { _0x46f47(); _0xdd368.closeModal(_0x4c56(0x262)); _0xdd368.resetSteps(); };const _0xc32ad = _0xb48ac(_0x4c56(0x241));if (_0xc32ad) _0xc32ad.onclick = () => {if (!_0xf8456) return _0xdd368.toast(_0x4c56(0x24a), _0x4c56(0x251));_0x46f47();_0xdd368.setLoading(_0xc32ad, true);let _0x5bbe7 = 1, _0x8a6df = 1, _0x6e544 = false;_0xc1751(_0x8a6df, _0x5bbe7);_0xdd53f = setInterval(async () => {if (_0x6e544) return;_0x8a6df++;if (_0x8a6df <= _0x25ae1) _0xc1751(_0x8a6df, _0x5bbe7);if (_0x8a6df < _0x25ae1) return;_0x6e544 = true;try {const _0x8c485 = await _0xdd368.backendFetch(_0xf5fd1(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456 }) });if (_0x8c485.status === _0x4c56(0x275)) {_0x46f47(); _0xdd368.setLoading(_0xc32ad, false); _0x6d7ae(_0x8c485.creditNpr);try { await _0xdd368.refreshData(_0x4c56(0x28e)); } catch (_) {}setTimeout(() => { _0xdd368.closeModal(_0x4c56(0x262)); _0xdd368.resetSteps(); }, 1800);return;}if (_0x8c485.status === _0x4c56(0x286)) {_0x46f47(); _0xdd368.setLoading(_0xc32ad, false); _0x6aea7(false, 0);return;}if (_0x5bbe7 >= _0xb7c5f) {_0x46f47();let _0x36b68 = {};try {_0x36b68 = await _0xdd368.backendFetch(_0xfdc72(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456, reason: _0x4c56(0x272) }) });if (_0x36b68.status === _0x4c56(0x275)) {_0xdd368.setLoading(_0xc32ad, false); _0x6d7ae(_0x36b68.creditNpr);try { await _0xdd368.refreshData(_0x4c56(0x28e)); } catch (_) {}setTimeout(() => { _0xdd368.closeModal(_0x4c56(0x262)); _0xdd368.resetSteps(); }, 1800);return;}} catch (_) {}_0xdd368.setLoading(_0xc32ad, false); _0x6aea7(Boolean(_0x36b68.lockedOut), Number(_0x36b68.failStreak || 0));return;}_0x5bbe7++; _0x8a6df = 0; _0xc1751(1, _0x5bbe7);} catch (_) {if (_0x5bbe7 >= _0xb7c5f) {_0x46f47();let _0x67597 = {};try { _0x67597 = await _0xdd368.backendFetch(_0xfdc72(), { method: _0x4c56(0x250), body: JSON.stringify({ orderRef: _0xf8456, reason: _0x4c56(0x272) }) }); } catch (_) {}_0xdd368.setLoading(_0xc32ad, false); _0x6aea7(Boolean(_0x67597.lockedOut), Number(_0x67597.failStreak || 0));return;}_0x5bbe7++; _0x8a6df = 0; _0xc1751(1, _0x5bbe7);} finally {_0x6e544 = false;}}, 1000);};}
+const API_INIT = '/api/autopay/init';
+const API_VERIFY = '/api/autopay/verify';
+const API_REJECT = '/api/autopay/reject';
+
+const QR_IMAGES = {
+  esewa: '/assets/img/esewa-qr.jpg?v=20261213',
+  khalti: '/assets/img/khalti-qr.jpg?v=20261213',
+  binance: '/assets/img/binance-qr.jpg?v=20261213',
+};
+
+const NAME_LABELS = {
+  binance: '<i class="fas fa-user"></i> Enter Your Binance / Wallet Name',
+  khalti: '<i class="fas fa-user"></i> Enter Your Khalti / Bank Account Name',
+  esewa: '<i class="fas fa-user"></i> Enter Your eSewa / Bank Account Name',
+};
+
+function fireConfetti() {
+  try {
+    if (window.srtFxConfetti) {
+      window.srtFxConfetti();
+      setTimeout(() => { try { window.srtFxConfetti && window.srtFxConfetti(); } catch (_) {} }, 350);
+    }
+  } catch (_) {}
+}
+
+export function _0x9e1a(ctx) {
+  const $ = (id) => document.getElementById(id);
+  const lockScroll = (on) => { document.documentElement.style.overflow = on ? 'hidden' : ''; };
+  const openOv = (id) => $(id)?.classList.remove('hidden');
+  const closeOv = (id) => $(id)?.classList.add('hidden');
+  const setBusy = (btn, on) => {
+    if (!btn) return;
+    btn.classList.toggle('loading', on);
+    btn.disabled = on;
+  };
+
+  let pendingAmount = 0;
+  let selectedMethod = 'esewa';
+  let selectedLabel = 'eSewa';
+  let activeOrderRef = '';
+  let activeCustomerName = '';
+  let pollTimer = null;
+  const MAX_CHECKS = 20;
+  const SEC_PER_CHECK = 3;
+
+  const stopTimer = () => {
+    if (pollTimer) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+    }
+  };
+
+  const updateQrImage = (method) => {
+    const img = $('qrPayImg') || document.querySelector('#qrFull .qr-img-wrap img');
+    if (!img) return;
+    img.src = QR_IMAGES[method] || QR_IMAGES.esewa;
+    img.alt = `${selectedLabel} QR`;
+  };
+
+  document.querySelectorAll('#methodPresets .amt-chip').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('#methodPresets .amt-chip').forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      selectedMethod = chip.dataset.method || 'esewa';
+      selectedLabel = chip.dataset.label || 'eSewa';
+      updateQrImage(selectedMethod);
+    });
+  });
+
+  const setView = (view) => {
+    $('apViewChecking')?.classList.toggle('hidden', view !== 1);
+    $('apViewCongrats')?.classList.toggle('hidden', view !== 2);
+    $('apViewRejected')?.classList.toggle('hidden', view !== 3);
+  };
+
+  const showCongrats = (creditNpr, newBalance, customerName) => {
+    stopTimer();
+    const displayName = String(customerName || activeCustomerName || ctx.getProfile?.()?.profileName || '').trim();
+    if ($('apCongratsAmt')) $('apCongratsAmt').textContent = `+ NRP ${creditNpr}`;
+    const nameEl = $('apCongratsName');
+    if (nameEl) {
+      if (displayName) {
+        nameEl.innerHTML = `<i class="fas fa-user-check" style="color:var(--neon-green)"></i> <span></span>`;
+        nameEl.querySelector('span').textContent = displayName;
+        nameEl.classList.remove('hidden');
+      } else {
+        nameEl.classList.add('hidden');
+      }
+    }
+    if ($('apCongratsBal')) $('apCongratsBal').textContent = `NRP ${newBalance}`;
+    if ($('ownerBalance') && newBalance !== undefined) $('ownerBalance').textContent = newBalance;
+    setView(2);
+    ctx.toast(`Congratulations${displayName ? `, ${displayName}` : ''}! NRP ${creditNpr} added to wallet!`, 'success');
+    fireConfetti();
+  };
+
+  const showWaitingAdmin = (msg, lockedOut, failStreak) => {
+    stopTimer();
+    let html = msg || 'Could not auto-verify in 60s. Waiting for Admin Approval.';
+    if (lockedOut) {
+      html += '<div style="margin-top:9px;padding:8px 10px;border-radius:9px;background:rgba(245,114,111,.14);border:1px solid rgba(245,114,111,.45);color:#fecaca;font-size:11.5px;line-height:1.45"><i class="fas fa-clock"></i> 3 continuous unmatched attempts &mdash; Auto-Verify is timed out for <strong>3 hours</strong>.</div>';
+    } else if (failStreak && failStreak > 0) {
+      html += `<div style="margin-top:6px;font-size:11px;color:var(--text-secondary)">Unmatched attempts: <strong style="color:var(--neon-amber)">${failStreak} / 3</strong> (3 continuous fails = 3h timeout)</div>`;
+    }
+    if ($('apRejectMsg')) $('apRejectMsg').innerHTML = html;
+    setView(3);
+    ctx.toast(
+      lockedOut ? 'Waiting for admin approval. Auto-verify timed out for 3 hours.' : 'Payment not auto-matched — Waiting for Admin Approval.',
+      lockedOut ? 'error' : 'info'
+    );
+  };
+
+  const startAutoVerify = () => {
+    stopTimer();
+    let checkNum = 1;
+    let secDigit = 1;
+    let inFlight = false;
+    let cancelled = false;
+    const secEl = $('apSecDigit');
+    const countEl = $('apCheckCount');
+    const refEl = $('apCheckRef');
+    const fillEl = $('apProgressFill');
+
+    if (refEl) refEl.textContent = activeOrderRef || '-';
+    if (countEl) countEl.textContent = String(checkNum);
+    if (secEl) secEl.textContent = String(secDigit);
+    if (fillEl) fillEl.style.width = '0%';
+    setView(1);
+
+    pollTimer = setInterval(async () => {
+      if (cancelled || inFlight) return;
+      secDigit++;
+      if (secDigit <= SEC_PER_CHECK && secEl) {
+        secEl.textContent = String(secDigit);
+        secEl.classList.remove('ap-sec-pop');
+        void secEl.offsetWidth;
+        secEl.classList.add('ap-sec-pop');
+      }
+      if (secDigit < SEC_PER_CHECK) return;
+      inFlight = true;
+      if (fillEl) fillEl.style.width = `${Math.round((checkNum / MAX_CHECKS) * 100)}%`;
+
+      try {
+        const res = await ctx.backendFetch(API_VERIFY, {
+          method: 'POST',
+          body: JSON.stringify({ orderRef: activeOrderRef }),
+        });
+        if (cancelled) return;
+        if (res.status === 'APPROVED') {
+          showCongrats(res.creditNpr, res.newBalance, res.customerName || res.userName);
+          return;
+        }
+        if (res.status === 'REJECTED') {
+          showWaitingAdmin(`Ref: <code>${activeOrderRef}</code> was rejected by admin.`, false, 0);
+          return;
+        }
+        if (checkNum >= MAX_CHECKS) {
+          stopTimer();
+          let rej = {};
+          try {
+            rej = await ctx.backendFetch(API_REJECT, {
+              method: 'POST',
+              body: JSON.stringify({ orderRef: activeOrderRef, reason: 'Unmatched after 20 checks' }),
+            });
+            if (rej.status === 'APPROVED') {
+              showCongrats(rej.creditNpr, rej.newBalance, rej.customerName || rej.userName);
+              return;
+            }
+          } catch (_) {}
+          showWaitingAdmin(
+            `Could not auto-verify Ref: <code>${activeOrderRef}</code> after 20 checks (60s).<br>Your request is now <strong>Waiting for Admin Approval</strong>.`,
+            Boolean(rej.lockedOut),
+            Number(rej.failStreak || 0)
+          );
+          return;
+        }
+        checkNum++;
+        secDigit = 0;
+        if (countEl) countEl.textContent = String(checkNum);
+      } catch (_) {
+        if (checkNum >= MAX_CHECKS) {
+          stopTimer();
+          let rej = {};
+          try {
+            rej = await ctx.backendFetch(API_REJECT, {
+              method: 'POST',
+              body: JSON.stringify({ orderRef: activeOrderRef, reason: 'Unmatched after 20 checks' }),
+            });
+          } catch (_) {}
+          showWaitingAdmin(
+            `Could not auto-verify Ref: <code>${activeOrderRef}</code> after 20 checks (60s).<br>Your request is now <strong>Waiting for Admin Approval</strong>.`,
+            Boolean(rej.lockedOut),
+            Number(rej.failStreak || 0)
+          );
+          return;
+        }
+        checkNum++;
+        secDigit = 0;
+        if (countEl) countEl.textContent = String(checkNum);
+      } finally {
+        inFlight = false;
+      }
+    }, 1000);
+
+    const cancelBtn = $('apCancelCheckBtn');
+    if (cancelBtn) {
+      cancelBtn.onclick = () => {
+        cancelled = true;
+        stopTimer();
+        closeOv('apStatusModal');
+      };
+    }
+  };
+
+  $('qrPayBtn')?.addEventListener('click', () => {
+    const amtInput = $('customAmount');
+    const amt = parseInt(amtInput ? amtInput.value : '0', 10);
+    if (!amt || amt < ctx.minAmount) {
+      ctx.toast(`Enter an amount of at least NRP ${ctx.minAmount}`, 'error');
+      return;
+    }
+    pendingAmount = amt;
+    ctx.setQrAmount(amt);
+    if ($('apAmtLabel')) $('apAmtLabel').textContent = `NRP ${amt}`;
+    if ($('apMethodLabel')) $('apMethodLabel').textContent = selectedLabel;
+    const lbl = $('apNameFieldLabel');
+    if (lbl) lbl.innerHTML = NAME_LABELS[selectedMethod] || NAME_LABELS.esewa;
+    const prof = ctx.getProfile();
+    const nameInput = $('apSenderName');
+    if (prof?.profileName && nameInput && !nameInput.value.trim()) {
+      nameInput.value = prof.profileName;
+    }
+    if ($('qrAmt')) $('qrAmt').textContent = `NRP ${amt}`;
+    if ($('txAmt')) $('txAmt').textContent = `NRP ${amt}`;
+    updateQrImage(selectedMethod);
+    openOv('apNameModal');
+    setTimeout(() => nameInput?.focus(), 50);
+  });
+
+  $('apCancelNameBtn')?.addEventListener('click', () => closeOv('apNameModal'));
+
+  $('apConfirmPayBtn')?.addEventListener('click', async () => {
+    const nameInput = $('apSenderName');
+    const senderName = (nameInput ? nameInput.value : '').trim();
+    if (senderName.length < 2) {
+      ctx.toast('Enter your account name first', 'error');
+      nameInput?.focus();
+      return;
+    }
+    const btn = $('apConfirmPayBtn');
+    setBusy(btn, true);
+    try {
+      const res = await ctx.backendFetch(API_INIT, {
+        method: 'POST',
+        body: JSON.stringify({
+          amount: pendingAmount,
+          currency: 'NPR',
+          customerName: senderName,
+          method: selectedMethod,
+        }),
+      });
+      activeOrderRef = res.orderRef || '';
+      activeCustomerName = senderName;
+      if ($('qrRefTag')) $('qrRefTag').textContent = activeOrderRef ? `· Ref: ${activeOrderRef}` : '';
+      updateQrImage(selectedMethod);
+      closeOv('apNameModal');
+      openOv('qrFull');
+      lockScroll(true);
+    } catch (e) {
+      ctx.toast(e.message || 'Could not start payment. Try again.', 'error');
+    } finally {
+      setBusy(btn, false);
+    }
+  });
+
+  $('qrClose')?.addEventListener('click', () => { closeOv('qrFull'); lockScroll(false); });
+  $('qrCancelBtn')?.addEventListener('click', () => { closeOv('qrFull'); lockScroll(false); });
+  $('qrPaidBtn')?.addEventListener('click', () => {
+    if (!activeOrderRef) return;
+    closeOv('qrFull');
+    lockScroll(false);
+    openOv('apStatusModal');
+    startAutoVerify();
+  });
+  $('apCongratsOkBtn')?.addEventListener('click', () => { stopTimer(); closeOv('apStatusModal'); });
+  $('apRejectCloseBtn')?.addEventListener('click', () => { stopTimer(); closeOv('apStatusModal'); });
+}
+
+export function _0x7c3b(ctx) {
+  const $ = (id) => document.getElementById(id);
+  let activeOrderRef = '';
+  let activeCustomerName = '';
+  let pollTimer = null;
+  const MAX_CHECKS = 20;
+  const SEC_PER_CHECK = 3;
+
+  const stopTimer = () => {
+    if (pollTimer) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+    }
+  };
+
+  const renderChecking = (secDigit, checkNum) => {
+    const box = $('storeTopupStatusBox');
+    if (!box) return;
+    const pct = Math.round((checkNum / MAX_CHECKS) * 100);
+    box.style.display = 'block';
+    box.style.borderColor = 'rgba(111,95,240,.45)';
+    box.style.color = 'var(--text-primary)';
+    box.innerHTML =
+      `<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px;font-weight:800">` +
+      `<i class="fas fa-circle-notch fa-spin" style="color:var(--neon-purple)"></i>` +
+      `<span>Checking Balance... <strong style="color:var(--neon-amber);font-family:var(--font-mono)">${secDigit}s</strong></span>` +
+      `<span style="color:var(--text-secondary);font-size:11px;font-family:var(--font-mono)">(${checkNum}/20)</span>` +
+      `</div><div style="width:100%;height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:5px">` +
+      `<div style="height:100%;width:${pct}%;background:linear-gradient(90deg,var(--neon-purple),var(--neon-green));transition:width .35s ease"></div>` +
+      `</div><div style="font-size:11px;color:var(--text-secondary)">Ref: <code>${activeOrderRef}</code> &middot; 1&ndash;3s per check</div>`;
+  };
+
+  const renderCongrats = (creditNpr, customerName) => {
+    const box = $('storeTopupStatusBox');
+    const displayName = String(customerName || activeCustomerName || '').trim();
+    if (box) {
+      box.style.display = 'block';
+      box.style.borderColor = 'rgba(61,220,151,.55)';
+      box.style.color = 'var(--neon-green)';
+      box.innerHTML =
+        `<div style="animation:apScaleIn .35s ease">` +
+        `<div style="font-weight:900;font-size:14px;margin-bottom:4px"><i class="fas fa-circle-check"></i> CONGRATULATIONS!</div>` +
+        `<div style="font-size:18px;font-weight:900;font-family:var(--font-mono);margin-bottom:3px">+ Rs ${creditNpr}</div>` +
+        (displayName ? `<div class="store-congrats-name" style="font-size:12px;color:var(--text-primary);font-weight:700;margin-bottom:2px"></div>` : '') +
+        `<div style="font-size:11.5px;color:var(--text-secondary)">Verified &amp; added to your wallet!</div>` +
+        `</div>`;
+      const nameNode = box.querySelector('.store-congrats-name');
+      if (nameNode && displayName) nameNode.textContent = `Verified for ${displayName}`;
+    }
+    ctx.toast(`Congratulations${displayName ? `, ${displayName}` : ''}! Rs ${creditNpr} added to wallet!`, 'success');
+    fireConfetti();
+  };
+
+  const renderWaitingAdmin = (lockedOut, failStreak) => {
+    const box = $('storeTopupStatusBox');
+    if (box) {
+      box.style.display = 'block';
+      box.style.borderColor = 'rgba(255,176,32,.55)';
+      box.style.color = 'var(--neon-amber)';
+      const extra = lockedOut
+        ? '<div style="margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(245,114,111,.14);border:1px solid rgba(245,114,111,.45);color:#fecaca;font-size:11px"><i class="fas fa-clock"></i> 3 continuous unmatched attempts &mdash; Auto-Verify timed out for <strong>3 hours</strong>.</div>'
+        : (failStreak > 0 ? `<div style="margin-top:4px;font-size:11px;color:var(--text-secondary)">Unmatched attempts: <strong>${failStreak} / 3</strong></div>` : '');
+      box.innerHTML =
+        `<div style="font-weight:900;font-size:13px;margin-bottom:4px"><i class="fas fa-hourglass-half"></i> WAITING FOR ADMIN APPROVAL</div>` +
+        `<div style="color:var(--text-primary)">Not auto-verified after 20 checks (Ref: <code>${activeOrderRef}</code>). Sent for Admin Approval.</div>${extra}`;
+    }
+    ctx.toast(
+      lockedOut ? 'Waiting for admin approval. Auto-verify timed out for 3 hours.' : 'Payment sent for Admin Approval.',
+      lockedOut ? 'error' : 'info'
+    );
+  };
+
+  const next1 = $('topupNext1');
+  if (next1) {
+    next1.onclick = () => {
+      const name = ($('topupEsewa')?.value || '').trim();
+      if (name.length < 2) return ctx.toast('Enter your eSewa / Bank account name', 'error');
+      ctx.goToTopupStep(2);
+    };
+  }
+
+  const next2 = $('topupNext2');
+  if (next2) {
+    next2.onclick = async () => {
+      const amt = parseInt($('topupAmount')?.value || '0', 10);
+      const name = ($('topupEsewa')?.value || '').trim();
+      if (!amt || amt < 10) return ctx.toast('Enter a valid amount (min Rs 10)', 'error');
+      ctx.setLoading(next2, true);
+      try {
+        const res = await ctx.backendFetch(API_INIT, {
+          method: 'POST',
+          body: JSON.stringify({ amount: amt, currency: 'NPR', customerName: name, method: 'esewa' }),
+        });
+        activeOrderRef = res.orderRef || '';
+        activeCustomerName = name;
+        const refLbl = $('storeTopupRefLabel');
+        if (refLbl) refLbl.textContent = `Pay Rs ${amt} · Ref: ${activeOrderRef}`;
+        const box = $('storeTopupStatusBox');
+        if (box) { box.style.display = 'none'; box.textContent = ''; }
+        ctx.goToTopupStep(3);
+      } catch (e) {
+        ctx.toast(e.message || 'Could not start deposit', 'error');
+      } finally {
+        ctx.setLoading(next2, false);
+      }
+    };
+  }
+
+  const back2 = $('topupBack2');
+  if (back2) back2.onclick = () => ctx.goToTopupStep(1);
+
+  const back3 = $('topupBack3');
+  if (back3) {
+    back3.onclick = () => {
+      stopTimer();
+      ctx.closeModal('topupModal');
+      ctx.resetSteps();
+    };
+  }
+
+  const submitBtn = $('submitTopup');
+  if (submitBtn) {
+    submitBtn.onclick = () => {
+      if (!activeOrderRef) return ctx.toast('Start deposit first', 'error');
+      stopTimer();
+      ctx.setLoading(submitBtn, true);
+      let checkNum = 1;
+      let secDigit = 1;
+      let inFlight = false;
+      renderChecking(secDigit, checkNum);
+
+      pollTimer = setInterval(async () => {
+        if (inFlight) return;
+        secDigit++;
+        if (secDigit <= SEC_PER_CHECK) renderChecking(secDigit, checkNum);
+        if (secDigit < SEC_PER_CHECK) return;
+        inFlight = true;
+
+        try {
+          const res = await ctx.backendFetch(API_VERIFY, {
+            method: 'POST',
+            body: JSON.stringify({ orderRef: activeOrderRef }),
+          });
+          if (res.status === 'APPROVED') {
+            stopTimer();
+            ctx.setLoading(submitBtn, false);
+            renderCongrats(res.creditNpr, res.customerName || res.userName);
+            try { await ctx.refreshData('profile'); } catch (_) {}
+            setTimeout(() => { ctx.closeModal('topupModal'); ctx.resetSteps(); }, 2200);
+            return;
+          }
+          if (res.status === 'REJECTED') {
+            stopTimer();
+            ctx.setLoading(submitBtn, false);
+            renderWaitingAdmin(false, 0);
+            return;
+          }
+          if (checkNum >= MAX_CHECKS) {
+            stopTimer();
+            let rej = {};
+            try {
+              rej = await ctx.backendFetch(API_REJECT, {
+                method: 'POST',
+                body: JSON.stringify({ orderRef: activeOrderRef, reason: 'Unmatched after 20 checks' }),
+              });
+              if (rej.status === 'APPROVED') {
+                ctx.setLoading(submitBtn, false);
+                renderCongrats(rej.creditNpr, rej.customerName || rej.userName);
+                try { await ctx.refreshData('profile'); } catch (_) {}
+                setTimeout(() => { ctx.closeModal('topupModal'); ctx.resetSteps(); }, 2200);
+                return;
+              }
+            } catch (_) {}
+            ctx.setLoading(submitBtn, false);
+            renderWaitingAdmin(Boolean(rej.lockedOut), Number(rej.failStreak || 0));
+            return;
+          }
+          checkNum++;
+          secDigit = 0;
+          renderChecking(1, checkNum);
+        } catch (_) {
+          if (checkNum >= MAX_CHECKS) {
+            stopTimer();
+            let rej = {};
+            try {
+              rej = await ctx.backendFetch(API_REJECT, {
+                method: 'POST',
+                body: JSON.stringify({ orderRef: activeOrderRef, reason: 'Unmatched after 20 checks' }),
+              });
+            } catch (_) {}
+            ctx.setLoading(submitBtn, false);
+            renderWaitingAdmin(Boolean(rej.lockedOut), Number(rej.failStreak || 0));
+            return;
+          }
+          checkNum++;
+          secDigit = 0;
+          renderChecking(1, checkNum);
+        } finally {
+          inFlight = false;
+        }
+      }, 1000);
+    };
+  }
+}
